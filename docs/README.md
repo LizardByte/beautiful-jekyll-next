@@ -8,6 +8,14 @@
   <h4 align="center">Build a beautiful and simple website in literally minutes.</h4>
 </div>
 
+> [!IMPORTANT]
+> **Beautiful Jekyll Next is archived and no longer maintained.** For new or existing sites, consider the original
+> [Beautiful Jekyll](https://github.com/daattali/beautiful-jekyll) or LizardByte's new Jekyll theme,
+> [Jackal](https://github.com/LizardByte/jackal).
+>
+> You are welcome to backport any improvements from this fork to upstream Beautiful Jekyll under the
+> [MIT License](../LICENSE).
+
 <div align="center">
   <a href="https://github.com/LizardByte/beautiful-jekyll-next"><img src="https://img.shields.io/github/stars/lizardbyte/beautiful-jekyll-next.svg?logo=github&style=for-the-badge" alt="GitHub stars"></a>
   <a href="https://github.com/LizardByte/beautiful-jekyll-next/actions/workflows/ci.yml?query=branch%3Amaster"><img src="https://img.shields.io/github/actions/workflow/status/lizardbyte/beautiful-jekyll-next/ci.yml.svg?branch=master&label=CI%20build&logo=github&style=for-the-badge" alt="GitHub Workflow Status (CI)"></a>
